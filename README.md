@@ -2,11 +2,9 @@
 
 **ColdTs Client** is a free, lightweight TeamSpeak 3/6 client for Android built with Jetpack Compose, powered by the Rust `tslib` engine. It is based on the open-source [TS6_Droid](https://github.com/flamme-demon/TS6_Droid) project by flammedev and its community derivatives.
 
-**کلاینت ColdTs** یک کلاینت آزاد و سبک تیم‌اسپیک ۳/۶ برای اندروید است که با Jetpack Compose ساخته شده و موتور آن کتابخانه Rust به نام `tslib` است. این پروژه بر پایه پروژه متن‌باز TS6_Droid توسعه یافته است.
-
 ---
 
-## ✨ Features / ویژگی‌ها
+## ✨ Features
 
 - 🌐 **English + فارسی (and 简体中文 / Français)** — the UI follows your **phone's language** automatically, with an in-app override
 - 🧊 **Icy blue Material 3 theme** — frost-blue palette for light & dark mode, snowflake launcher icon
@@ -31,31 +29,6 @@ Prebuilt APKs are produced by **GitHub Actions** on every push:
 - **Actions → latest successful run → Artifacts → `ColdTs-Client-debug-apk`**
 - Tagged releases (`v*`) publish an APK under [Releases](../../releases)
 
-فایل APK از بخش **Actions** (آخرین بیلد موفق → Artifacts) یا از بخش **Releases** برای نسخه‌های تگ‌شده قابل دانلود است.
-
----
-
-## 🛠 Building from source / کامپایل سورس
-
-The native `tslib` `.so` libraries for all ABIs are committed under `app/src/main/jniLibs`, so no Rust toolchain is required:
-
-```bash
-./gradlew :app:assembleDebug -x buildRustLibs
-```
-
-APK output: `app/build/outputs/apk/debug/app-debug.apk`
-
-GitHub Actions builds automatically on push to `main` / build branches and on `v*` tags (see `.github/workflows/android-build.yml`).
-
----
-
-## 🌍 Language / زبان
-
-The app language follows the **system (phone) language** by default: English for `en`, **فارسی** for `fa`, 简体中文 for `zh`, Français for `fr`. You can also override it manually in **Settings → Language** (a manual choice restarts the app).
-
-زبان برنامه به‌صورت پیش‌فرض از **زبان گوشی** پیروی می‌کند؛ فارسی، انگلیسی، چینی و فرانسوی پشتیبانی می‌شوند و می‌توانید از «تنظیمات → زبان» زبان را دستی هم عوض کنید.
-
----
 
 ## 🧾 Credits & License
 
